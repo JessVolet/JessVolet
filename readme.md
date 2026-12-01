@@ -1,28 +1,41 @@
-# Hi 👋, I'm Volet
+# Hi, I'm Volet 👋
 
-### An experienced Shell developer
+I build practical tools for Linux desktops and systems. Most of my work is about making everyday workflows easier to understand, configure, and maintain.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=JessVolet" alt="JessVolet" /></a> </p>
+I work mainly with shell scripting and Linux, and I also build desktop plugins and small applications. I enjoy projects where the details matter: clear controls, useful documentation, and honest notes about what has and has not been tested.
 
-- 🔭 I'm currently working on **VGUARD a volumes linux management.**
+## Featured projects
 
-- 🌱 I'm currently learning **Scripting, Pipelines, Proxies**
+### Linux desktop
 
-- 🤝 I'm looking for help with **VGUARD**
+- **[Gbuds Widget](https://github.com/JessVolet/Gbuds-Widget)** — A Dux Shell widget for Galaxy Buds, with battery and connection status, controls, and desktop layouts. It uses the companion CLI below.
+- **[gbuds-cli](https://github.com/JessVolet/gbuds-cli)** — A Linux command-line client and Python library for reading status from and controlling Samsung Galaxy Buds over Bluetooth.
+- **[DuxConsole](https://github.com/JessVolet/DuxConsole)** — A desktop shell project. The repository currently uses a development branch as its default, so check the README and branch before using it.
+- **[LinuxME Dotfiles](https://github.com/JessVolet/Dotfiles-LinuxME)** — My SwayFX, Quickshell, and Matugen setup, with screenshots and installation scripts.
 
-- 💬 Ask me about **Linux systems and infraestructure for systems.**
+### Linux systems and infrastructure
 
-- 📫 How to reach me **contact@jessvega.me**
+- **[VGUARD](https://github.com/JessVolet/vguard)** — A Linux CLI/TUI for managing and auditing storage policies, permissions, and SELinux contexts.
+- **[Home Server Infrastructure](https://github.com/JessVolet/ServerInfraestructureDockers)** — Documentation and deployment tools for a Fedora Server home lab.
 
-- ⚡ Fun fact **Everyone can learn with the correct teacher!**
+## More projects
 
-- 👨‍💻 All of my projects are available at **[https://jessvega.me/](https://jessvega.me/)**
+I also work on small apps, experiments, game projects, and coursework. You can browse them in my [repositories](https://github.com/JessVolet?tab=repositories).
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/JessVolet" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="JessVolet" height="30" width="40" /></a>
-<a href="https://dev.to/voletst" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="voletst" height="30" width="40" /></a>
-</p>
+## About me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/bash" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bash" alt="bash" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/laravel" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=laravel" alt="laravel" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/php" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=php" alt="php" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/sass" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=sass" alt="sass" width="40" height="40"/> </a></p>
+I’m interested in Linux systems, desktop tools, infrastructure, and approachable technical documentation. I’m happy to hear about bugs, ideas, and contributions—please check each project’s README for its current status and contribution notes.
+
+**Website:** [jessvega.me](https://jessvega.me/) · **Dev.to:** [voletst](https://dev.to/voletst) · **Email:** [contact@jessvega.me](mailto:contact@jessvega.me)
+
+---
+
+## En español
+
+Desarrollo herramientas prácticas para escritorios y sistemas Linux. Me interesan los proyectos que hacen más sencillo entender, configurar y mantener las tareas de todos los días.
+
+Trabajo sobre todo con Linux y scripting de shell; también creo plugins de escritorio y aplicaciones pequeñas. En mis proyectos procuro cuidar los controles, la documentación y explicar con claridad qué se ha probado y qué sigue pendiente.
+
+Puedes explorar el resto de mis proyectos en mis [repositorios](https://github.com/JessVolet?tab=repositories). Para conocer el estado, los requisitos y las formas de contribuir, consulta el README de cada proyecto.
+
+**Sitio web:** [jessvega.me](https://jessvega.me/) · **Correo:** [contact@jessvega.me](mailto:contact@jessvega.me)
