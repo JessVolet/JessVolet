@@ -19,6 +19,10 @@ I work mainly with shell scripting and Linux, and I also build desktop plugins a
 - **[VGUARD](https://github.com/JessVolet/vguard)** — A Linux CLI/TUI for managing and auditing storage policies, permissions, and SELinux contexts.
 - **[Home Server Infrastructure](https://github.com/JessVolet/ServerInfraestructureDockers)** — Documentation and deployment tools for a Fedora Server home lab.
 
+### Document tools
+
+- **[PDF Tools](https://github.com/JessVolet/pdf-tools)** — A monorepo of three independent document and PDF editor prototypes, with separate dependencies and app folders.
+
 ## More projects
 
 I also work on small apps, experiments, game projects, and coursework. You can browse them in my [repositories](https://github.com/JessVolet?tab=repositories).
@@ -38,5 +42,7 @@ Desarrollo herramientas prácticas para escritorios y sistemas Linux. Me interes
 Trabajo sobre todo con Linux y scripting de shell; también creo plugins de escritorio y aplicaciones pequeñas. En mis proyectos procuro cuidar los controles, la documentación y explicar con claridad qué se ha probado y qué sigue pendiente.
 
 Puedes explorar el resto de mis proyectos en mis [repositorios](https://github.com/JessVolet?tab=repositories). Para conocer el estado, los requisitos y las formas de contribuir, consulta el README de cada proyecto.
+
+También puedes ver [PDF Tools](https://github.com/JessVolet/pdf-tools), una colección de tres prototipos independientes para crear y editar documentos.
 
 **Sitio web:** [jessvega.me](https://jessvega.me/) · **Correo:** [contact@jessvega.me](mailto:contact@jessvega.me)
