@@ -10,8 +10,9 @@ I work mainly with shell scripting and Linux, and I also build desktop plugins a
 
 - **[Gbuds Widget](https://github.com/JessVolet/Gbuds-Widget)** — A Dux Shell widget for Galaxy Buds, with battery and connection status, controls, and desktop layouts. It uses the companion CLI below.
 - **[gbuds-cli](https://github.com/JessVolet/gbuds-cli)** — A Linux command-line client and Python library for reading status from and controlling Samsung Galaxy Buds over Bluetooth.
-- **[DuxConsole](https://github.com/JessVolet/DuxConsole)** — A desktop shell project. The repository currently uses a development branch as its default, so check the README and branch before using it.
+- **[DuxConsole](https://github.com/JessVolet/DuxConsole)** — An in-development modular gaming console overlay for Dux Shell.
 - **[LinuxME Dotfiles](https://github.com/JessVolet/Dotfiles-LinuxME)** — My SwayFX, Quickshell, and Matugen setup, with screenshots and installation scripts.
+- **[VMonitorSRV](https://github.com/JessVolet/VMonitorSRV)** — Dux Shell widgets for monitoring remote servers through a Glances-based HTTP API.
 
 ### Linux systems and infrastructure
 
